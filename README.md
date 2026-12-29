@@ -30,24 +30,80 @@
 
 **[Открыть Solar Drift](https://escapist001.github.io/pulsefold/#AgBwDgACC1oAAgECAQIQQhBGAAACAAIAQgASNAAgICBgISRhIE0AQhAEEAIQEgQ-ABAIEEhAgBBCU29sYXIgRHJpZnSIAAUOBR0NKw05D0cPVh9kHw)** · [Видео со звуком](https://github.com/escapist001/pulsefold/releases/download/v2.0.1/Pulsefold-2.mp4) · [Код](https://github.com/escapist001/pulsefold)
 
-## Другие проекты
+## [Штрихпара 2.0](https://escapist001.github.io/shtrikhpara/#/scenes/diafragma) · Проверка инструкций
 
-**[Штрихпара 2.0](https://escapist001.github.io/shtrikhpara/#/projects/perelist/reviews?from=R1&to=R2&part=slot-12)** · [Код](https://github.com/escapist001/shtrikhpara)
+<a href="https://escapist001.github.io/shtrikhpara/#/scenes/diafragma">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/shtrikhpara.jpg">
+    <img src="assets/shtrikhpara.webp" alt="У камеры расходятся линзы, лепестки диафрагмы и сменное кольцо объектива" width="100%">
+  </picture>
+</a>
 
-При замене детали сервис показывает её на 3D-модели и находит нужные шаги инструкции. Алгоритм сравнения я написал на Go и скомпилировал в WebAssembly.
+В объективе заменили кольцо 4 мм на 6 мм. Штрихпара показывает, как это повлияет на сборку и какие шаги инструкции нужно проверить. Алгоритм сравнения я написал на Go и собрал для браузера через WebAssembly.
 
-**[OCPP Monitor](https://escapist001.github.io/ocpp-monitor/)** · [Код](https://github.com/escapist001/ocpp-monitor)
+**[Разобрать объектив](https://escapist001.github.io/shtrikhpara/#/scenes/diafragma)** · [Сверить ведомости](https://escapist001.github.io/shtrikhpara/#/projects/perelist/reviews?from=R1&to=R2&part=slot-12) · [Код](https://github.com/escapist001/shtrikhpara)
 
-Написал на Python сервер и симулятор зарядных станций, чтобы проверять сбои связи без реального оборудования.
+## [OCPP Monitor](https://escapist001.github.io/ocpp-monitor/) · Зарядные станции
 
-**[Радар госзаказа](https://escapist001.github.io/edu-procurement/)** · [Код и методика](https://github.com/escapist001/edu-procurement)
+<a href="https://escapist001.github.io/ocpp-monitor/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ocpp-monitor.jpg">
+    <img src="assets/ocpp-monitor.webp" alt="На дисплее зарядной станции меняется шкала мощности" width="100%">
+  </picture>
+</a>
 
-Собрал на Python данные о 10 022 закупках. Для 2 448 из них нашёл цены победителей и показал на карте, где сильнее снижалась начальная цена.
+Чтобы проверить, как сервер отреагирует на обрыв связи, я написал на Python симулятор зарядных станций. В демо видно, как меняется мощность и когда в последний раз отвечала каждая станция.
 
-**[Планер для Telegram](https://escapist001.github.io/tg-planner/)** · [Код](https://github.com/escapist001/tg-planner)
+**[Открыть демо](https://escapist001.github.io/ocpp-monitor/)** · [Как устроен сервер](https://escapist001.github.io/cv/cases/ocpp.html) · [Код](https://github.com/escapist001/ocpp-monitor)
 
-Парсер на JavaScript превращает фразу «каждый вторник в 10 проверить сборку» в задачу с еженедельным напоминанием.
+## [Радар госзаказа](https://escapist001.github.io/edu-procurement/) · Аналитика закупок
 
-**[Пандарин](https://escapist001.github.io/cv/pandarin/)** · Тренажёр китайского
+<a href="https://escapist001.github.io/edu-procurement/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/edu-procurement.jpg">
+    <img src="assets/edu-procurement.webp" alt="Луч радара проходит по отметкам на круговой шкале. В выборке 10 022 закупки" width="100%">
+  </picture>
+</a>
 
-Написал на TypeScript алгоритм интервальных повторений. Если ошибиться в первом задании урока, иероглиф 你 вернётся через два упражнения.
+Собрал на Python данные о 10 022 закупках из ЕИС. Для 2 448 из них нашёл в протоколах цены победителей и показал на карте, где сильнее снижалась начальная цена.
+
+**[Открыть карту](https://escapist001.github.io/edu-procurement/)** · [Пример расчёта](https://escapist001.github.io/cv/cases/radar.html) · [Код](https://github.com/escapist001/edu-procurement)
+
+## [Планер](https://escapist001.github.io/tg-planner/) · Бот для Telegram
+
+<a href="https://escapist001.github.io/tg-planner/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tg-planner.jpg">
+    <img src="assets/tg-planner.webp" alt="В планере появляются отметки о выполненных задачах, затем календарь перелистывается" width="100%">
+  </picture>
+</a>
+
+«Каждый вторник в 10 проверить сборку» превращается в задачу с еженедельным напоминанием. В браузере работает тот же парсер на JavaScript, который я написал для бота.
+
+**[Проверить фразу](https://escapist001.github.io/tg-planner/)** · [Настроить бота](https://github.com/escapist001/tg-planner/blob/main/SETUP.md) · [Код](https://github.com/escapist001/tg-planner)
+
+## [中文](https://escapist001.github.io/chinese/) · Китайский для начинающих
+
+<a href="https://escapist001.github.io/chinese/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/chinese.jpg">
+    <img src="assets/chinese.webp" alt="Карточки с иероглифами 中文 и четыре варианта произношения слога ma" width="100%">
+  </picture>
+</a>
+
+Чтобы услышать разницу между mā и mǎ, полезно увидеть, как меняется высота голоса. Для тренажёра я сделал студию тонов на Web Audio API. Микрофон нужен только для упражнения, запись остаётся в браузере.
+
+**[Открыть тренажёр](https://escapist001.github.io/chinese/)** · [Попробовать фонетику](https://escapist001.github.io/chinese/#/pinyin) · [Код](https://github.com/escapist001/chinese)
+
+## [CV](https://escapist001.github.io/cv/) · Интерактивное резюме
+
+<a href="https://escapist001.github.io/cv/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cv.jpg">
+    <img src="assets/cv.webp" alt="Разрез модели с алюминиевой крышкой, стеклом и эмалированным корпусом" width="100%">
+  </picture>
+</a>
+
+Для сайта с резюме я смоделировал в Blender механизм из алюминия, стекла и эмали. В Three.js его можно разобрать и посмотреть, как движется каретка внутри.
+
+**[Открыть резюме](https://escapist001.github.io/cv/)** · [English CV](https://escapist001.github.io/cv/en.html) · [Код](https://github.com/escapist001/cv)
