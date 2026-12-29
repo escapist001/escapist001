@@ -30,6 +30,19 @@
 
 **[Открыть Solar Drift](https://escapist001.github.io/pulsefold/#AgBwDgACC1oAAgECAQIQQhBGAAACAAIAQgASNAAgICBgISRhIE0AQhAEEAIQEgQ-ABAIEEhAgBBCU29sYXIgRHJpZnSIAAUOBR0NKw05D0cPVh9kHw)** · [Видео со звуком](https://github.com/escapist001/pulsefold/releases/download/v2.0.1/Pulsefold-2.mp4) · [Код](https://github.com/escapist001/pulsefold)
 
+## [Ridgecut](https://escapist001.github.io/ridgecut/) · Маршруты в 3D
+
+<a href="https://escapist001.github.io/ridgecut/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ridgecut.jpg">
+    <img src="assets/ridgecut.webp" alt="Маршрут на склоне Маттерхорна и связанный с ним профиль высот в Ridgecut" width="100%">
+  </picture>
+</a>
+
+Из записи с часов можно сделать ролик о походе, подписать перевалы и обрезать участок у дома. Рельеф я строю в Three.js, а видео собираю через WebCodecs прямо в браузере. GPX остаётся на твоём устройстве.
+
+**[Повернуть Маттерхорн](https://escapist001.github.io/ridgecut/)** · [Ролик, 6 с](https://github.com/escapist001/ridgecut/releases/download/v1.0.0/Matterhorn.mp4) · [Код](https://github.com/escapist001/ridgecut)
+
 ## [Штрихпара 2.0](https://escapist001.github.io/shtrikhpara/#/scenes/diafragma) · Проверка инструкций
 
 <a href="https://escapist001.github.io/shtrikhpara/#/scenes/diafragma">
