@@ -2,7 +2,7 @@
 
 Пишу на TypeScript и Python, работаю с Vue, React и Ruby on Rails. В «Артисе» руководил IT-отделом и разработал систему мониторинга зарядных станций.
 
-[Резюме на русском](https://escapist001.github.io/cv/) · [English CV](https://escapist001.github.io/cv/en.html)
+**[Галерея девяти проектов](https://escapist001.github.io/cv/lab/)** · [Резюме на русском](https://escapist001.github.io/cv/) · [English CV](https://escapist001.github.io/cv/en.html)
 
 ## [Cartonist](https://escapist001.github.io/cartonist/) · Конструктор упаковки
 
@@ -41,7 +41,7 @@
 
 Из записи с часов можно сделать ролик о походе, подписать перевалы и обрезать участок у дома. Рельеф я строю в Three.js, а видео собираю через WebCodecs прямо в браузере. GPX остаётся на твоём устройстве.
 
-**[Повернуть Маттерхорн](https://escapist001.github.io/ridgecut/)** · [Ролик, 6 с](https://github.com/escapist001/ridgecut/releases/download/v1.0.0/Matterhorn.mp4) · [Код](https://github.com/escapist001/ridgecut)
+**[Повернуть Маттерхорн](https://escapist001.github.io/ridgecut/)** · [Пример проекта](https://github.com/escapist001/ridgecut/releases/download/v1.1.0/Matterhorn.ridgecut) · [Ролик, 6 с](https://github.com/escapist001/ridgecut/releases/download/v1.0.0/Matterhorn.mp4) · [Код](https://github.com/escapist001/ridgecut)
 
 ## [Штрихпара 2.0](https://escapist001.github.io/shtrikhpara/#/scenes/diafragma) · Проверка инструкций
 
@@ -54,7 +54,7 @@
 
 В объективе заменили кольцо 4 мм на 6 мм. Штрихпара показывает, как это повлияет на сборку и какие шаги инструкции нужно проверить. Алгоритм сравнения я написал на Go и собрал для браузера через WebAssembly.
 
-**[Разобрать объектив](https://escapist001.github.io/shtrikhpara/#/scenes/diafragma)** · [Сверить ведомости](https://escapist001.github.io/shtrikhpara/#/projects/perelist/reviews?from=R1&to=R2&part=slot-12) · [Код](https://github.com/escapist001/shtrikhpara)
+**[Разобрать объектив](https://escapist001.github.io/shtrikhpara/#/scenes/diafragma)** · [Пробная сборка](https://escapist001.github.io/shtrikhpara/#/projects/diafragma/manual?run=1) · [Сверить ведомости](https://escapist001.github.io/shtrikhpara/#/projects/perelist/reviews?from=R1&to=R2&part=slot-12) · [Код](https://github.com/escapist001/shtrikhpara)
 
 ## [OCPP Monitor](https://escapist001.github.io/ocpp-monitor/) · Зарядные станции
 
@@ -93,7 +93,7 @@
 
 «Каждый вторник в 10 проверить сборку» превращается в задачу с еженедельным напоминанием. В браузере работает тот же парсер на JavaScript, который я написал для бота.
 
-**[Проверить фразу](https://escapist001.github.io/tg-planner/)** · [Настроить бота](https://github.com/escapist001/tg-planner/blob/main/SETUP.md) · [Код](https://github.com/escapist001/tg-planner)
+**[Составить расписание](https://escapist001.github.io/tg-planner/)** · [Настроить бота](https://github.com/escapist001/tg-planner/blob/main/SETUP.md) · [Код](https://github.com/escapist001/tg-planner)
 
 ## [中文](https://escapist001.github.io/chinese/) · Китайский для начинающих
 
@@ -106,7 +106,7 @@
 
 Чтобы услышать разницу между mā и mǎ, полезно увидеть, как меняется высота голоса. Для тренажёра я сделал студию тонов на Web Audio API. Микрофон нужен только для упражнения, запись остаётся в браузере.
 
-**[Открыть тренажёр](https://escapist001.github.io/chinese/)** · [Попробовать фонетику](https://escapist001.github.io/chinese/#/pinyin) · [Код](https://github.com/escapist001/chinese)
+**[Открыть тренажёр](https://escapist001.github.io/chinese/)** · [Тоны на слух](https://escapist001.github.io/chinese/#/dictation/tones) · [Попробовать фонетику](https://escapist001.github.io/chinese/#/pinyin) · [Код](https://github.com/escapist001/chinese)
 
 ## [CV](https://escapist001.github.io/cv/) · Интерактивное резюме
 
