@@ -4,20 +4,35 @@
 
 [Резюме на русском](https://escapist001.github.io/cv/) · [English CV](https://escapist001.github.io/cv/en.html)
 
-## [Pulsefold](https://escapist001.github.io/pulsefold/) · 3D-драм-машина в браузере
+## [Cartonist](https://escapist001.github.io/cartonist/) · Конструктор упаковки
 
-Нарисуй два ритма на кольцах и двигай ползунок между A и B. Общие удары сохраняют пульс, а остальные плавно появляются и затихают. Отправь другу постер с QR-кодом. По нему откроется редактор с обоими ритмами и твоими настройками микшера, чтобы друг мог сделать ремикс.
-
-<a href="https://escapist001.github.io/pulsefold/">
+<a href="https://escapist001.github.io/cartonist/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/pulsefold.jpg">
-    <img src="assets/pulsefold.webp" alt="Открыть Pulsefold. Пять колец драм-машины раздвигаются в 3D, справа видны микшер и ползунок A/B." width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cartonist.jpg">
+    <img src="assets/cartonist.webp" alt="Открыть Cartonist. Плоская развёртка складывается в коробку чая Yuzu и раскрывается обратно." width="100%">
   </picture>
 </a>
 
-Собрал инструмент на TypeScript и React. За объёмную модель отвечает Three.js, за синтез звука — Web Audio API. Готовый ритм можно скачать в WAV или разобрать на пять дорожек в MIDI.
+Задай размеры коробки, добавь свои картинки на любую из 13 деталей и проверь, как закроется крышка. Если развёртка больше листа A4, редактор разложит её на несколько листов с метками совмещения.
 
-**[Играть в браузере](https://escapist001.github.io/pulsefold/)** · [Исходный код](https://github.com/escapist001/pulsefold) · [Видео со звуком](https://github.com/escapist001/pulsefold/releases/tag/v1.0.0)
+Для 3D-модели и печати я использую один чертёж в миллиметрах. В Three.js его рёбра задают оси сгиба, в PDF и SVG они превращаются в линии реза и сгиба. Картинки остаются в браузере.
+
+**[Собрать коробку](https://escapist001.github.io/cartonist/)** · [Пример на одном A4](https://github.com/escapist001/cartonist/releases/download/v1.1.0/Yuzu-mini.pdf) · [Исходный код](https://github.com/escapist001/cartonist)
+
+## [Pulsefold 2.0](https://escapist001.github.io/pulsefold/#AgBwDgACC1oAAgECAQIQQhBGAAACAAIAQgASNAAgICBgISRhIE0AQhAEEAIQEgQ-ABAIEEhAgBBCU29sYXIgRHJpZnSIAAUOBR0NKw05D0cPVh9kHw) · Музыкальная студия
+
+<a href="https://escapist001.github.io/pulsefold/#AgBwDgACC1oAAgECAQIQQhBGAAACAAIAQgASNAAgICBgISRhIE0AQhAEEAIQEgQ-ABAIEEhAgBBCU29sYXIgRHJpZnSIAAUOBR0NKw05D0cPVh9kHw">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/pulsefold.jpg">
+    <img src="assets/pulsefold.webp" alt="Открыть аранжировку Solar Drift. Пять цветных колец Pulsefold раздвигаются, показывая дорожки инструмента." width="100%">
+  </picture>
+</a>
+
+Нажми пробел в демо. За восемь тактов к ритму добавятся бас, малый барабан и мелодия. Измени партии и отправь другу постер с QR-кодом. Он откроет твой трек в редакторе и сможет продолжить с того же места.
+
+Я упаковал обе ритмические партии, микс и аранжировку до 16 тактов в саму ссылку. Звук синтезирует Web Audio API. Отдельный поток готовит MIDI, стереомикс и пять синхронных WAV-дорожек.
+
+**[Сыграть Solar Drift](https://escapist001.github.io/pulsefold/#AgBwDgACC1oAAgECAQIQQhBGAAACAAIAQgASNAAgICBgISRhIE0AQhAEEAIQEgQ-ABAIEEhAgBBCU29sYXIgRHJpZnSIAAUOBR0NKw05D0cPVh9kHw)** · [Видео со звуком](https://github.com/escapist001/pulsefold/releases/download/v2.0.1/Pulsefold-2.mp4) · [Исходный код](https://github.com/escapist001/pulsefold)
 
 ## Другие проекты
 
